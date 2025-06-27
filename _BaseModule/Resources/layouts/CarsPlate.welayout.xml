@@ -6,10 +6,10 @@
     <transform>
       <offsetPosition x="0.0199999958" y="3.71999979" z="0" />
       <offsetRotation x="-0" y="0" z="0" />
-      <scale x="0.10" y="0.10" z="1" />
+      <scale x="0.10" y="0.10" z=".01" />
     </transform>
-    <defaultStyle> 
-      <colorMask2>000000</colorMask2> 
+    <defaultStyle>
+      <colorMask2>000000</colorMask2>
       <colorMask1>FFFFFF</colorMask1>
       <color>FFFFFFFF</color>
       <coatStrength>0.332</coatStrength>
@@ -25,13 +25,11 @@
       <transform>
         <offsetPosition x="-0" y="-0" z="0" />
         <offsetRotation x="-0" y="0" z="0" />
-        <scale x="0.065" y="0.065" z="1" />
+        <scale x="0.065" y="0.065" z=".01" />
       </transform>
-      <defaultStyle>
+      <decalStyle>
         <color>000000FF</color>
-        <smoothness>0.01</smoothness>
-        <metallic>1</metallic>
-      </defaultStyle>
+      </decalStyle>
     </self>
   </children>
 </WELayout>

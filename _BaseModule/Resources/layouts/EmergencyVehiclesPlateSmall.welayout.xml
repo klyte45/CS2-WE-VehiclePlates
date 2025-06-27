@@ -3,7 +3,7 @@
     <transform>
       <offsetPosition x="0.0249999966" y="3.8889997" z="0" />
       <offsetRotation x="-0" y="0" z="0" />
-      <scale x="0.085" y="0.085" z="1" />
+      <scale x="0.085" y="0.085" z=".01" />
     </transform>
     <imageMesh atlas="basicPlates">
       <image>GenericPlate</image>
@@ -26,23 +26,14 @@
       <transform>
         <offsetPosition x="-0" y="-0" z="0" />
         <offsetRotation x="-0" y="0" z="0" />
-        <scale x="0.055" y="0.055" z="1" />
+        <scale x="0.055" y="0.055" z=".01" />
       </transform>
       <textMesh fontName="PlateContentFont" maxWidthMeters="0.255">
         <text formulae="&amp;BelzontWE.Builtin.WEVehicleFn;GetVehiclePlate"></text>
       </textMesh>
-      <defaultStyle>
+      <decalStyle>
         <color>FF0000FF</color>
-        <emissiveColor>FFFFFFFF</emissiveColor>
-        <metallic>0.2</metallic>
-        <smoothness>0.2</smoothness>
-        <emissiveIntensity>0</emissiveIntensity>
-        <emissiveExposureWeight>0</emissiveExposureWeight>
-        <coatStrength>0.4</coatStrength>
-        <colorMask1>FFFFFF</colorMask1>
-        <colorMask2>FFFFFF</colorMask2>
-        <colorMask3>FFFFFF</colorMask3>
-      </defaultStyle>
+      </decalStyle>
     </self>
   </children>
 </WELayout>
