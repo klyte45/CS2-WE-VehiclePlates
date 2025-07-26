@@ -24,15 +24,17 @@ namespace VehiclePlates
             log.Info(nameof(OnLoad));
 
             if (GameManager.instance.modManager.TryGetExecutableAsset(this, out var asset))
-                log.Info($"Current mod asset at {asset.path}"); 
+                log.Info($"Current mod asset at {asset.path}");
             GameManager.instance.RegisterUpdater(DoWhenLoaded);
         }
 
         private void DoWhenLoaded()
         {
             log.Info($"Loading patches");
-            DoPatches();
-            RegisterFiles();
+            if (DoPatches())
+            {
+                RegisterFiles();
+            }
         }
 
         private void RegisterFiles()
@@ -55,7 +57,7 @@ namespace VehiclePlates
             WEFontManagementBridge.RegisterModFonts(typeof(Mod).Assembly, fontsDirectory);
         }
 
-        private void DoPatches()
+        private bool DoPatches()
         {
             if (AppDomain.CurrentDomain.GetAssemblies().SingleOrDefault(assembly => assembly.GetName().Name == "BelzontWE") is Assembly weAssembly)
             {
@@ -80,8 +82,10 @@ namespace VehiclePlates
             }
             else
             {
-                throw new Exception("Write Everywhere dll file required for using this mod! Check if it's enabled.");
+                log.Error($"Write Everywhere dll file required for using mod {GetType().Assembly.GetName().Name}! Check if it's enabled.");
+                return false;
             }
+            return true;
 
         }
 
