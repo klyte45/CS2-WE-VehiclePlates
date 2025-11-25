@@ -1,2 +1,2 @@
-#  v1.1.0r2
-Using decal shader for default plates text
+#  v1.1.0r3
+Updates for game version 1.5

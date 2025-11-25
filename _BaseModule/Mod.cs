@@ -1,4 +1,5 @@
 ﻿using BridgeWE;
+using Colossal.Core;
 using Colossal.Logging;
 using Game;
 using Game.Modding;
@@ -25,7 +26,7 @@ namespace VehiclePlates
 
             if (GameManager.instance.modManager.TryGetExecutableAsset(this, out var asset))
                 log.Info($"Current mod asset at {asset.path}");
-            GameManager.instance.RegisterUpdater(DoWhenLoaded);
+            MainThreadDispatcher.RegisterUpdater(DoWhenLoaded);
         }
 
         private void DoWhenLoaded()
