@@ -1,0 +1,34 @@
+<WELayout>
+  <children>
+    <self itemName="Plate">
+      <transform pivot="TopCenter" alignment="Left" arrayAxisOrder="XYZ">
+        <offsetPosition x="-2.29136461E-08" y="1.17071342" z="-2.52803254" />
+        <offsetRotation x="350.029968" y="180" z="5.166916E-14" />
+        <scale x="0.4" y="0.13" z="1" />
+        <mustDraw>0</mustDraw>
+        <instanceCount>-1</instanceCount>
+        <arrayInstances x="1" y="1" z="1" />
+        <arraySpacing x="0" y="0" z="0" />
+      </transform>
+      <layoutMesh>
+        <layout>K45WE_VehiclePlates:CarsPlate</layout>
+      </layoutMesh>
+    </self>
+  </children>
+  <children>
+    <self itemName="Plate">
+      <transform pivot="BottomCenter" alignment="Left" arrayAxisOrder="XYZ">
+        <offsetPosition x="1.46485757E-09" y="0.41" z="2.410482" />
+        <offsetRotation x="0.200024143" y="0" z="-1.909173E-14" />
+        <scale x="0.4" y="0.13" z="1" />
+        <mustDraw>0</mustDraw>
+        <instanceCount>-1</instanceCount>
+        <arrayInstances x="1" y="1" z="1" />
+        <arraySpacing x="0" y="0" z="0" />
+      </transform>
+      <layoutMesh>
+        <layout>K45WE_VehiclePlates:CarsPlate</layout>
+      </layoutMesh>
+    </self>
+  </children>
+</WELayout>

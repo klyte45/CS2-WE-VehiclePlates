@@ -1,26 +1,34 @@
 <WELayout>
   <children>
     <self itemName="Plate">
+      <transform alignment="Left" arrayAxisOrder="XYZ">
+        <offsetPosition x="2.49839829E-08" y="0.311979949" z="1.36378348" />
+        <offsetRotation x="-0" y="0" z="0" />
+        <scale x="0.4" y="0.13" z="1" />
+        <mustDraw>0</mustDraw>
+        <instanceCount>-1</instanceCount>
+        <arrayInstances x="1" y="1" z="1" />
+        <arraySpacing x="0" y="0" z="0" />
+      </transform>
       <layoutMesh>
         <layout>CarsPlate</layout>
       </layoutMesh>
-      <transform>
-        <offsetPosition x="2.49839829E-08" y="0.311979949" z="1.36378348" />
-        <offsetRotation x="0" y="0.00" z="0" />
-        <scale x="0.4" y="0.13" z="1" />
-      </transform>
     </self>
   </children>
   <children>
     <self itemName="Plate">
+      <transform alignment="Left" arrayAxisOrder="XYZ">
+        <offsetPosition x="-2.1719484E-09" y="0.8698675" z="-1.10329354" />
+        <offsetRotation x="350.625" y="180" z="2.57888922E-14" />
+        <scale x="0.4" y="0.13" z="1" />
+        <mustDraw>0</mustDraw>
+        <instanceCount>-1</instanceCount>
+        <arrayInstances x="1" y="1" z="1" />
+        <arraySpacing x="0" y="0" z="0" />
+      </transform>
       <layoutMesh>
         <layout>CarsPlate</layout>
       </layoutMesh>
-      <transform>
-        <offsetPosition x="0" y="0.867081" z="-1.07844913" />
-        <offsetRotation x="-6.40000057" y="180" z="0" />
-        <scale x="0.4" y="0.13" z="1" />
-      </transform>
     </self>
   </children>
 </WELayout>

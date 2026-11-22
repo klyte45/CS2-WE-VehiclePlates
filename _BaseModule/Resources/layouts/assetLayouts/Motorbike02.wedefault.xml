@@ -1,0 +1,18 @@
+<WELayout>
+  <children>
+    <self itemName="Plate">
+      <transform alignment="Left" arrayAxisOrder="XYZ">
+        <offsetPosition x="1.70593069E-08" y="0.5861477" z="-0.9638384" />
+        <offsetRotation x="336.217834" y="180" z="-2.224443E-13" />
+        <scale x="0.2" y="0.17" z="1" />
+        <mustDraw>0</mustDraw>
+        <instanceCount>-1</instanceCount>
+        <arrayInstances x="1" y="1" z="1" />
+        <arraySpacing x="0" y="0" z="0" />
+      </transform>
+      <layoutMesh>
+        <layout>K45WE_VehiclePlates:MotorcyclesPlate</layout>
+      </layoutMesh>
+    </self>
+  </children>
+</WELayout>
