@@ -1,4 +1,5 @@
-<WELayout>
+﻿<WELayout>
+  <updateGroup>0x00001102</updateGroup>
   <self itemName="New item">
     <imageMesh atlas="basicPlates">
       <image>GenericPlate</image>
@@ -18,6 +19,7 @@
     </defaultStyle>
   </self>
   <children>
+      <updateGroup>0x00001102</updateGroup>
     <self itemName="Text">
       <textMesh fontName="PlateContentFont" maxWidthMeters="0.3">
         <text formulae="&amp;BelzontWE.Builtin.WEVehicleFn;GetVehiclePlate"/>

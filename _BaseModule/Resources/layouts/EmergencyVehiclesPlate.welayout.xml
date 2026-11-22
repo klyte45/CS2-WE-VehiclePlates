@@ -1,4 +1,5 @@
-<WELayout>
+﻿<WELayout>
+  <updateGroup>0x00001102</updateGroup>
   <self itemName="New item">
     <transform>
       <offsetPosition x="0.0249999966" y="3.8889997" z="0" />
@@ -22,6 +23,7 @@
     </defaultStyle>
   </self>
   <children>
+      <updateGroup>0x00001102</updateGroup>
     <self itemName="Text">
       <transform>
         <offsetPosition x="-0" y="-0" z="0" />

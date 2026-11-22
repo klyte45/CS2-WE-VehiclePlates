@@ -67,9 +67,15 @@ namespace VehiclePlates
                     (typeof(WEFontManagementBridge), "FontManagementBridge"),
                     (typeof(WEImageManagementBridge), "ImageManagementBridge"),
                     (typeof(WETemplatesManagementBridge), "TemplatesManagementBridge"),
+                    (typeof(WEUpdateGroupBridge), "UpdateGroupBridge"),
                 })
                 {
-                    var targetType = exportedTypes.First(x => x.Name == sourceClassName);
+                    var targetType = exportedTypes.FirstOrDefault(x => x.Name == sourceClassName);
+                    if (targetType == null)
+                    {
+                        log.Warn($"WE type not found while patching: {sourceClassName} (PSL may require a newer Write Everywhere)");
+                        continue;
+                    }
                     foreach (var method in type.GetMethods(BindingFlags.Public | BindingFlags.Static))
                     {
                         var srcMethod = targetType.GetMethod(method.Name, allFlags, null, method.GetParameters().Select(x => x.ParameterType).ToArray(), null);
